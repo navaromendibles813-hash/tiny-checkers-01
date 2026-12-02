@@ -85,7 +85,7 @@ def V(b,s):
 N=[0];T={}
 def Z(b,s,d,a,y):
  N[0]+=1
- if N[0]>12000:raise X()
+ if N[0]>20000:raise X()
  k=(tuple(b),s,d);e=T.get(k)
  if e is not None:return e
  v=M(b,s)
@@ -136,7 +136,7 @@ def B(b,s):
   except X:break
   if w is not None:
    z=w;v.remove(z);v.insert(0,z)
-  if N[0]>=12000:break
+  if N[0]>=20000:break
   d+=1
  return z
 while True:

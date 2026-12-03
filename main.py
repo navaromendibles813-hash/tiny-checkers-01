@@ -105,6 +105,7 @@ def Z(b,s,d,a,y):
  return w
 def Q(b,s,a,y):
  N[0]+=1
+ if N[0]>20000:raise X()
  v=M(b,s)
  if not v:return -100000
  t=V(b,s)

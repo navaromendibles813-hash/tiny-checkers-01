@@ -72,14 +72,14 @@ def A(b,h):
  elif p==-1 and e//4==0:p=-2
  n[e]=p;return n,k
 def V(b,s):
- t=0
+ t=0;u=275+(25 if sum(1 for x in b if x)<=6 else 0)
  for i in range(32):
   p=b[i]
   if not p:continue
   if p==1:v=100+S[i]
   elif p==-1:v=100+S[31-i]
-  elif p==2:v=275+K[i]
-  else:v=275+K[31-i]
+  elif p==2:v=u+K[i]
+  else:v=u+K[31-i]
   t+=v if p>0 else -v
  return t*s
 N=[0];T={}
